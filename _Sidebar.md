@@ -1,1 +1,20 @@
-## API Reference
+## Documentation
+* Introduction
+* API
+  * `new`
+  * `.add()`
+  * `.exists()`
+  * `.remove()`
+  * `.includes()`
+  * `.concat()`
+  * `.clear()`
+  * `.attach()`
+  * `.isEmpty`
+  * `.getPayload()`
+  * `.getPartialPayload()`
+  * `.getValues()`
+  * `.toJSON()`
+  * `.toString()`
+  * `.toQueryString()`
+  * `.fromQueryString()`
+* Usage with Typescript
