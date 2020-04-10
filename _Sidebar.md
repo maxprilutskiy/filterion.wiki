@@ -1,7 +1,7 @@
 ## Documentation
 * [[Home]]
 * API
-  * `new`
+  * [`.new()`](https://github.com/prilutskiy/filterion/wiki/api-new)
   * `.add()`
   * `.exists()`
   * `.remove()`
