@@ -16,10 +16,7 @@ Also, the base `Filterion<S>` type can be extended:
 ```typescript
 import { Filterion } from 'filterion';
 
-interface IUser {
-  name: string;
-}
-
+interface IUser { name: string; }
 class UserFilter extends Filterion<IUser> {}
 
 const f = new UserFilter();
