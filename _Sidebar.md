@@ -4,7 +4,7 @@
   * [`new`](https://github.com/prilutskiy/filterion/wiki/Constructor)
   * [`.add`](https://github.com/prilutskiy/filterion/wiki/Add-filter)
   * [`.exists()`](https://github.com/prilutskiy/filterion/wiki/Check-filter-existance)
-  * [`[.remove()]`]
+  * `[[.remove()]]`
   * `.includes()`
   * `.concat()`
   * `.clear()`
