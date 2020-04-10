@@ -7,7 +7,8 @@ const filterion = new Filterion<{ name: string }>()
   .add('price', 649);
 
 /*
-error TS2345: Argument of type '"price"' is not assignable to parameter of type '"name"'.
+error TS2345: Argument of type '"price"' is not
+assignable to parameter of type '"name"'.
 */
 ```
 
