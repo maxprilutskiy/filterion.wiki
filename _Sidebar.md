@@ -1,5 +1,5 @@
 ## Documentation
-* [[Introduction]]
+* [[Home]]
 * API
   * `new`
   * `.add()`
