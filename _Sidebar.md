@@ -2,9 +2,9 @@
 * [[Home]]
 * API
   * [`new`](https://github.com/prilutskiy/filterion/wiki/Constructor)
-  * `.add()`
-  * `.exists()`
-  * `.remove()`
+  * [`.add`](https://github.com/prilutskiy/filterion/wiki/Add-filter)
+  * [`.exists()`](https://github.com/prilutskiy/filterion/wiki/Check-filter-existance)
+  * [[`.remove()`]]
   * `.includes()`
   * `.concat()`
   * `.clear()`
