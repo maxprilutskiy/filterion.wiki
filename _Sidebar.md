@@ -1,6 +1,6 @@
 ## Documentation
-* Introduction
-* API
+Introduction
+API
   * `new`
   * `.add()`
   * `.exists()`
@@ -19,7 +19,7 @@
   * `.toString()`
   * `.toQueryString()`
   * `.fromQueryString()`
-* Usage with Typescript
-* Advanced
+Usage with Typescript
+Advanced
   * Custom operators
   * Global configuration
